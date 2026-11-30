@@ -1,4 +1,4 @@
-# AI & Data Science Bootcamp
+# AI & Data Science 
 
 ## Overview
 
